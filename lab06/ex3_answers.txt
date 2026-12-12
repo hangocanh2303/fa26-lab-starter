@@ -1,1 +1,1 @@
-1. 
+1. critical_path = clock-to-q + add + mul + setup =  10 + 45 + 60 + 10 = 125ns
